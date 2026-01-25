@@ -1,0 +1,22 @@
+2026-01-24 19:13:06,068 | root |  INFO: Logs are saved in /home/nprivault/NTU/joshua_chan/deep_galerkin/logs/tmp
+2026-01-24 19:13:06,069 | root |  DEBUG: Current configuration: {'training': True, '_parameters': {}, '_buffers': {}, '_non_persistent_buffers_set': set(), '_backward_pre_hooks': OrderedDict(), '_backward_hooks': OrderedDict(), '_is_full_backward_hook': None, '_forward_hooks': OrderedDict(), '_forward_hooks_with_kwargs': OrderedDict(), '_forward_hooks_always_called': OrderedDict(), '_forward_pre_hooks': OrderedDict(), '_forward_pre_hooks_with_kwargs': OrderedDict(), '_state_dict_hooks': OrderedDict(), '_state_dict_pre_hooks': OrderedDict(), '_load_state_dict_pre_hooks': OrderedDict(), '_load_state_dict_post_hooks': OrderedDict(), '_modules': {'u_layer': ModuleList(
+  (0): Linear(in_features=2, out_features=20, bias=True)
+  (1-5): 5 x Linear(in_features=20, out_features=20, bias=True)
+  (6): Linear(in_features=20, out_features=1, bias=True)
+), 'u_bn_layer': ModuleList(
+  (0-6): 7 x BatchNorm1d(20, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+), 'p_layer': ModuleList(
+  (0): Linear(in_features=2, out_features=20, bias=True)
+  (1-5): 5 x Linear(in_features=20, out_features=20, bias=True)
+  (6): Linear(in_features=20, out_features=1, bias=True)
+), 'p_bn_layer': ModuleList(
+  (0-6): 7 x BatchNorm1d(20, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+), 'loss': MSELoss(), 'activation': Tanh()}, 'f_fun': <function dgm_f_example at 0x7beff2a4c0e0>, 'boundary_fun': None, 'n': 2, 'dim_in': 1, 'deriv_map': array([[1., 0.],
+       [0., 0.],
+       [0., 2.]]), 'zeta_map': array([0, 0]), 'deriv_condition_deriv_map': None, 'deriv_condition_zeta_map': None, 'dim_out': 1, 'coordinate': array([0]), 'phi_fun': <function phi_example at 0x7beff2a54400>, 'psi_fun': <function psi_example at 0x7beff2bb0860>, 'lr': 0.001, 'weight_decay': 0, 'batch_normalization': False, 'nb_states': 10, 'ori_x_lo': -8.0, 'ori_x_hi': 8.0, 'x_lo': -9.6, 'x_hi': 9.6, 't_lo': 0.0, 't_hi': 0.5, 'epochs': 8000, 'device': device(type='cuda'), 'verbose': False, 'fix_all_dim_except_first': False, 'working_dir': 'logs/tmp', 'working_dir_full_path': '/home/nprivault/NTU/joshua_chan/deep_galerkin/logs/tmp'}
+2026-01-24 19:17:24,880 | matplotlib.backends.backend_pdf |  DEBUG: Assigning font /F1 = '/usr/share/matplotlib/mpl-data/fonts/ttf/DejaVuSans.ttf'
+2026-01-24 19:17:24,900 | matplotlib.backends.backend_pdf |  DEBUG: Embedding font /usr/share/matplotlib/mpl-data/fonts/ttf/DejaVuSans.ttf.
+2026-01-24 19:17:24,900 | matplotlib.backends.backend_pdf |  DEBUG: Writing TrueType font.
+2026-01-25 13:27:41,423 | ipykernel.comm |  ERROR: No such comm target registered: jupyter.widget.control
+2026-01-25 13:27:41,427 | Comm |  WARNING: No such comm: f460cca7-7b17-4c9b-afbc-195dbba04ae0
+2026-01-25 13:27:41,429 | Comm |  DEBUG: Current comms: []
